@@ -1,0 +1,21 @@
+name;status;fmin;fmax;blende_weit;blende_tele;af;preis_info
+Nikon AF-S DX 18-140 VR;habe;18;140;3.5;5.6;ja;Allround
+Nikon AF-S 70-300 VR (D90-Bundle);habe;70;300;4.5;5.6;ja;Tele
+Tamron SP 60 f/2 Makro (DX);habe;60;60;2;2;ja;Makro
+Tamron SP 90 f/2.8 VC Makro;habe;90;90;2.8;2.8;ja;Makro
+Chinon 28 f/2.8 (M42);habe_manuell;28;28;2.8;2.8;nein;Adapter nötig
+Revuenon 50 f/1.8 (M42);habe_manuell;50;50;1.8;1.8;nein;Adapter nötig
+Revuenon/Chinon 55 f/1.7 (M42, 2x);habe_manuell;55;55;1.7;1.7;nein;Adapter nötig
+Vivitar 75-240 f/4.5 (M42?);habe_manuell;75;240;4.5;4.5;nein;Adapter nötig
+Sigma 10-20 f/3.5 EX HSM;vorschlag;10;20;3.5;3.5;ja;⭐ 100 € (18.12.) Grenze 110 €
+Sigma 10-20 f/4-5.6 HSM;vorschlag;10;20;4;5.6;ja;⭐ 80 € (Grenze 90 €), 14.12. noch da
+Tokina 11-16 f/2.8;vorschlag;11;16;2.8;2.8;ja;Grenze 120 €
+Tamron 10-24 f/3.5-4.5;vorschlag;10;24;3.5;4.5;ja;Grenze 90 €
+Nikon AF-S 50 f/1.8G;vorschlag;50;50;1.8;1.8;ja;80-90 € (🤔), Grenze 70 €
+Nikon AF-S 24-70 f/2.8G;vorschlag;24;70;2.8;2.8;ja;Beobachtung (>=350 €)
+Nikon AF-S 14-24 f/2.8G;vorschlag;14;24;2.8;2.8;ja;Beobachtung (>=420 €)
+Nikon AF-S 70-200 f/2.8 VR II;vorschlag;70;200;2.8;2.8;ja;Beobachtung (>=600 €)
+Nikon AF-S 80-400 VR;vorschlag;80;400;4.5;5.6;ja;Beobachtung (360-400 €, ältere D-Version)
+Sigma/Tamron 150-600;vorschlag;150;600;5;6.3;ja;Beobachtung (610-950 €)
+Sigma 105 f/2.8 Makro;vorschlag;105;105;2.8;2.8;ja;Beobachtung (130-250 €)
+Nikon AF-S DX 40 f/2.8 Micro;vorschlag;40;40;2.8;2.8;ja;Beobachtung (150-250 €)

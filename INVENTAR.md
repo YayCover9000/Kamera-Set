@@ -23,6 +23,7 @@
 | Vivitar 75–240 mm 1:4,5 Auto Zoom (Nr. 37515491) | Mount unklar (Vivitar nutzte Wechsel-T-Mounts, vermutlich M42) | 75–240 / f/4.5 | 67 mm | manuell | _offen_ | | _offen_ |
 | Nikon AF-S Nikkor 70-300 mm f/4.5-5.6G ED VR (aus Bundle mit D90) | Nikon F | 70–300 / f/4.5–5.6 | 67 mm (laut Wissen, prüfen) | AF-S, VR | gekauft 250 € (Bundle), Eingang & Test offen: VR, Klackern, Linsen | | ja (Tele) |
 | Tamron SP 60 mm f/2 Di II LD Macro 1:1 (Nikon F, nur DX) | Nikon F | 60 / f/2, Makro 1:1 | 55 mm (laut Wissen, prüfen) | AF (Motor im Objektiv laut Wissen), kein Stabilisator | gekauft 17.10.2026 für 150 € (Vinted), Eingang & Test offen | | ja (Makro) |
+| Sigma 10-20 mm f/3.5 EX DC HSM (Nikon F, DX; Aufdruck „10-20 1:3,5 DC HSM“) | Nikon F | 10–20 / f/3.5 | 82 mm (laut Wissen, prüfen) | HSM-AF | gekauft Dez 2026 über Vinted (ca. 85–100 €, Verkäuferannahme/Preis offen); Eingang & Test offen: Linsen (Pilz/Kratzer), AF; ohne OVP und Deckel | | ja (Weitwinkel) |
 | | | | | | | | |
 
 ## Sonstiges Zubehör

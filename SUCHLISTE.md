@@ -40,11 +40,11 @@ Preise = Artikelpreis ohne Käuferschutz; Verfügbarkeit vor Kauf prüfen. Vom t
 | Modell | Preis | Link | gefunden |
 |---|---|---|---|
 | Sigma 10-20 mm f/4-5.6 EX DC HSM (inkl. UV-Filter) | 80 € | https://www.vinted.de/items/10734889452-obiettivo-sigma-10-20-hsm-nikon | 10./11.11., am 14.12. noch verfügbar |
-| Sigma 10-20 mm f/3.5 EX DC HSM (ohne OVP/Deckel) | 100 € | https://www.vinted.de/items/11244199479-sigma-10-20-35-attacco-nikon | 18.12. |
 | Nikon Akku EN-EL15 (älteste Version) | 9 € | https://www.vinted.de/items/10854728258-nikon-akku-en-el15 | 22.12. |
 | Nikon Akku EN-EL15 | 20 € | https://www.vinted.de/items/11064132592-batterie-nikon-en-el15 | 22.12. |
 
 ## Bereits gekauft / vorhanden
+Neu: Sigma 10-20 mm f/3.5 EX DC HSM (Vinted, Dez 2026, Eingang offen).
 D7500, AF-S DX 18–140 VR, Tamron SP 60 f/2 Macro (150 €, Eingang offen), D90 + AF-S 70-300 VR (250 €, Eingang offen), Zoom H5, LED-Licht, Blitz, Anker-Powerbank, diverse Analog-Kameras/-Objektive (siehe INVENTAR.md).
 
 ## Notizen

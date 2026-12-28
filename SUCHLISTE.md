@@ -34,13 +34,12 @@ Der Nutzer will nach dem Tele erstmal nichts mehr kaufen. Die Liste ist eine **B
 | 2 | Reserve-Akku EN-EL15 (Fernauslöser MC-DC2 bestellt 19.10.) | passend zur D7500 (MC-DC2-Anschluss, Akku EN-EL15a/b/c) | 12 / 20 € bzw. 30 / 40 € | Suche aktiv (Vinted) |
 | 1 | Stativ / Fernauslöser | Victiv 182 cm vorhanden (ca. 1,3 kg, bei voller Höhe wackelig); ggf. stabileres Reisestativ oder Einbeinstativ für 70-300, Fernauslöser | – | noch keine Suche; erst Filter, dann Stativ-Frage |
 
-## Top-Funde offen (⭐ aus dem Vinted-Check, Stand 27.12.2026)
+## Top-Funde offen (⭐ aus dem Vinted-Check, Stand 28.12.2026)
 Preise = Artikelpreis ohne Käuferschutz; Verfügbarkeit vor Kauf prüfen. Vom täglichen Check gepflegt.
 
 | Modell | Preis | Link | gefunden |
 |---|---|---|---|
-| Sigma 10-20 mm f/4-5.6 EX DC HSM (inkl. UV-Filter) | 80 € | https://www.vinted.de/items/10734889452-obiettivo-sigma-10-20-hsm-nikon | 10./11.11., am 27.12. noch verfügbar |
-| Tokina 11-16 mm f/2.8 AT-X Pro DX II (eigener AF-Motor, inkl. UV 77 mm), Preis von 150 € gesenkt | 100 € | https://www.vinted.de/items/11044576064-tokina-11-16mm-f28-at-x-pro-dx-ii-per-nikon-f-a-filtro-uv-gobe-77mm | 27.12. |
+| Sigma 10-20 mm f/4-5.6 EX DC HSM (inkl. UV-Filter) | 80 € | https://www.vinted.de/items/10734889452-obiettivo-sigma-10-20-hsm-nikon | 10./11.11., am 28.12. noch verfügbar |
 
 ## Bereits gekauft / vorhanden
 Neu: Sigma 10-20 mm f/3.5 EX DC HSM (Vinted, Dez 2026, Eingang offen).

@@ -16,18 +16,18 @@ Automatisch erzeugt aus `uebersicht/objektive.csv` mit `python3 uebersicht/erzeu
 | Revuenon 50 f/1.8 (M42) | 50 mm | f/1.8 | nein | Adapter nötig |
 | Revuenon/Chinon 55 f/1.7 (M42, 2x) | 55 mm | f/1.7 | nein | Adapter nötig |
 | Vivitar 75-240 f/4.5 (M42?) | 75–240 mm | f/4.5 | nein | Adapter nötig |
-| Sigma 10-20 f/3.5 EX HSM | 10–20 mm | f/3.5 | ja | gekauft Dez 2026 (Eingang offen) |
 
 ## Vorschläge gegen Bestand
 
 | Objektiv | Bereich | Blende | Wirkung auf den Bestand | Abgedeckt vom Bestand | Lichtstärke | Stand/Preis |
 |---|---|---|---|---|---|---|
+| Tokina 11-16 f/2.8 | 11–16 mm | f/2.8 | **schließt Lücke** | 0 % | lichtstark, Bereich noch frei | Grenze 120 € |
+| Sigma 10-20 f/3.5 EX HSM | 10–20 mm | f/3.5 | **schließt Lücke** | 15 % | nein (f/3.5) | Grenze 110 € |
+| Sigma 10-20 f/4-5.6 HSM | 10–20 mm | f/4–5.6 | **schließt Lücke** | 15 % | nein (f/4) | ⭐ 80 € (Grenze 90 €), 14.12. noch da |
+| Tamron 10-24 f/3.5-4.5 | 10–24 mm | f/3.5–4.5 | **teilweise Dopplung** | 33 % | nein (f/3.5) | Grenze 90 € |
 | Sigma/Tamron 150-600 | 150–600 mm | f/5–6.3 | **teilweise Dopplung** | 50 % | nein (f/5) | Beobachtung (610-950 €) |
+| Nikon AF-S 14-24 f/2.8G | 14–24 mm | f/2.8 | **teilweise Dopplung (aber lichtstärker)** | 53 % | lichtstark, Bereich noch frei | Beobachtung (>=420 €) |
 | Nikon AF-S 80-400 VR | 80–400 mm | f/4.5–5.6 | **Dopplung** | 82 % | nein (f/4.5) | Beobachtung (360-400 €, ältere D-Version) |
-| Sigma 10-20 f/4-5.6 HSM | 10–20 mm | f/4–5.6 | **Dopplung** | 100 % | nein (f/4) | ⭐ 80 € (Grenze 90 €), 14.12. noch da |
-| Tamron 10-24 f/3.5-4.5 | 10–24 mm | f/3.5–4.5 | **Dopplung** | 100 % | nein (f/3.5) | Grenze 90 € |
-| Tokina 11-16 f/2.8 | 11–16 mm | f/2.8 | **Dopplung (aber lichtstärker)** | 100 % | lichtstark, Bereich noch frei | Grenze 120 € |
-| Nikon AF-S 14-24 f/2.8G | 14–24 mm | f/2.8 | **Dopplung (aber lichtstärker)** | 100 % | lichtstark, Bereich noch frei | Beobachtung (>=420 €) |
 | Nikon AF-S 24-70 f/2.8G | 24–70 mm | f/2.8 | **Dopplung (aber lichtstärker)** | 100 % | lichtstark, Bereich noch frei | Beobachtung (>=350 €) |
 | Nikon AF-S DX 40 f/2.8 Micro | 40 mm | f/2.8 | **Dopplung (aber lichtstärker)** | 100 % | lichtstark, Bereich noch frei | Beobachtung (150-250 €) |
 | Nikon AF-S 50 f/1.8G | 50 mm | f/1.8 | **Dopplung (aber lichtstärker)** | 100 % | lichtstark, Bereich noch frei | 80-90 € (🤔), Grenze 70 € |

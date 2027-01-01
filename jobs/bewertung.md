@@ -48,3 +48,5 @@ Mehrfach-Kaltschuh/Erweiterung (mit 2–3 Schuhen, 1/4"-Gewinde): ✅ bis 8 €,
 Adapter M42 auf Nikon F: mit Korrekturlinse (Unendlich-Fokus) ✅ bis 8 €, 🤔 bis 14 €; ohne Linse nur für Nahbereich. Alles grobe Schätzungen, ungeprüft.
 
 Klett-Trennwände für Kamerarucksack (gepolstert, einzeln oder Set): ✅ bis 5 €, 🤔 bis 10 €. Maße (Höhe × Breite) müssen zum K&F-Rucksackfach passen; Klett-Seite (Haken/Flausch) beachten. Grobe Schätzung, ungeprüft.
+
+Erfahrung (Jan 2027): Erstes Sigma 10-20 f/3.5 (Inserat 11244199479) zurückgeschickt – fester Belag am Frontring, Gegenlichtblende gerissen, obwohl „keine Gebrauchsspuren“ angegeben. Nicht erneut melden. Bei Weitwinkel/Objektiven Fotos von Frontring und Blende prüfen; bei Verdacht auf Belag/Pilz nachfragen (Foto mit Taschenlampe durch das Objektiv).

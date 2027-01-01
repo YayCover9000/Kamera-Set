@@ -23,6 +23,7 @@
 | Vivitar 75–240 mm 1:4,5 Auto Zoom (Nr. 37515491) | Mount unklar (Vivitar nutzte Wechsel-T-Mounts, vermutlich M42) | 75–240 / f/4.5 | 67 mm | manuell | _offen_ | | _offen_ |
 | Nikon AF-S Nikkor 70-300 mm f/4.5-5.6G ED VR (aus Bundle mit D90) | Nikon F | 70–300 / f/4.5–5.6 | 67 mm (laut Wissen, prüfen) | AF-S, VR | gekauft 250 € (Bundle), Eingang & Test offen: VR, Klackern, Linsen | | ja (Tele) |
 | Tamron SP 60 mm f/2 Di II LD Macro 1:1 (Nikon F, nur DX) | Nikon F | 60 / f/2, Makro 1:1 | 55 mm (laut Wissen, prüfen) | AF (Motor im Objektiv laut Wissen), kein Stabilisator | gekauft 17.10.2026 für 150 € (Vinted), Eingang & Test offen | | ja (Makro) |
+| Nikon AF Zoom-Nikkor 35–70 mm f/3.3–4.5 (alt, „Made in Japan“, von alter Film-/DSLR-Kamera gefunden, Jan 2027) | Nikon F | 35–70 / f/3.3–4.5 (an DX ca. 52–105 mm KB) | 52 mm (laut Wissen/Quellen, am Objektiv prüfen) | Schraubantrieb-AF (kein Motor im Objektiv; D7500/D90 treiben ihn), kein VR, Blendenring (auf f/22 stellen und arretieren); Nahbereich ca. 0,5 m, Makro-Stellung ca. 0,35 m | Zustand _offen_ (Linsen, Zoomring, Blende prüfen) | | ja (Test) |
 | | | | | | | | |
 
 ## Sonstiges Zubehör

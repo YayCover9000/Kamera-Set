@@ -16,6 +16,7 @@ Automatisch erzeugt aus `uebersicht/objektive.csv` mit `python3 uebersicht/erzeu
 | Revuenon 50 f/1.8 (M42) | 50 mm | f/1.8 | nein | Adapter nötig |
 | Revuenon/Chinon 55 f/1.7 (M42, 2x) | 55 mm | f/1.7 | nein | Adapter nötig |
 | Vivitar 75-240 f/4.5 (M42?) | 75–240 mm | f/4.5 | nein | Adapter nötig |
+| Nikon AF 35-70 f/3.3-4.5 (alt) | 35–70 mm | f/3.3–4.5 | ja | Schraubantrieb-AF, Zustand offen |
 
 ## Vorschläge gegen Bestand
 
